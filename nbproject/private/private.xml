@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/home/october/NetBeansProjects/outlet/src/java/outlet/models/subCategoryFetcher.java</file>
+            <file>file:/home/october/NetBeansProjects/outlet/web/js/indexpage.js</file>
+            <file>file:/home/october/NetBeansProjects/outlet/src/java/outlet/models/MyDAO.java</file>
+            <file>file:/home/october/NetBeansProjects/outlet/web/WEB-INF/views/admin.jsp</file>
+            <file>file:/home/october/NetBeansProjects/outlet/src/java/outlet/models/categoryFetcher.java</file>
+            <file>file:/home/october/NetBeansProjects/outlet/src/java/outlet/models/myFun.java</file>
+            <file>file:/home/october/NetBeansProjects/outlet/src/java/outlet/models/emailVerifier.java</file>
+            <file>file:/home/october/NetBeansProjects/outlet/src/java/outlet/models/checkMail.java</file>
+            <file>file:/home/october/NetBeansProjects/outlet/src/java/outlet/models/SignInModel.java</file>
+            <file>file:/home/october/NetBeansProjects/outlet/src/java/outlet/models/SellerLoginModel.java</file>
+            <file>file:/home/october/NetBeansProjects/outlet/src/java/outlet/models/RegisterModel.java</file>
+            <file>file:/home/october/NetBeansProjects/outlet/src/java/outlet/controller/FrontController.java</file>
+        </group>
+    </open-files>
+</project-private>
